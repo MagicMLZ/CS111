@@ -1,0 +1,51 @@
+<!-- lab 3 -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Miles's Poker Tracker</title>
+        <link rel="stylesheet" href="pokertracker.css">
+    </head>
+    <body>
+        <h1>Miles's Poker Tracker</h1>
+        
+        <div class="container">
+            <div class="converter-section">
+                <p>Enter your session details below.</p>
+                
+                <div class="input-group"> <!-- Fields for user input -->
+                    <p> <label for="inputNumber">Buy-In:</label> 
+                    <input type="number" id="buyInField" placeholder="$"></p>
+					<p><label for="inputNumber">Blinds:</label>
+                    <input type="number" id="sb" placeholder="Small Blind">
+					<input type="number" id="bb" placeholder="Big Blind"></p>
+					<p> <label for="inputNumber">Hours Spent Playing:</label> 
+                    <input type="number" id="hoursInput" placeholder="E.G: 4.75"></p>
+					<p> <label for="inputNumber">Cash Out:</label> 
+                    <input type="number" id="cashOut" placeholder="$"></p>
+                </div>
+                
+				<div>
+                    <!-- appropriate functions are called onclick -->
+                    <button onclick="logSession()">Log Session</button>
+                </div>
+                
+                <div id="totalStats" class="display-area result">
+                    <!-- Calculation result will be displayed here -->
+					<p id="totalWinnings">Total Revenue:</p>
+					<p id="totalWinningsValue"></p>
+					<p id="totalHours">Total Hours Played:</p>
+					<p id="totalHoursValue"></p>
+					<p id="totalBuyIns">Total Bought In:</p>
+					<p id="totalBuyInsValue"></p>
+					<p id="totalProfit">Total Profit:</p>
+					<p id="totalProfitValue"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- script in an external js file -->
+        <script src="pokertracker.js"></script>
+    </body>
+</html>
